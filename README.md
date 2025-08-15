@@ -20,7 +20,7 @@ This project contains an agent team ready to cook on hyperbeam. This team uses c
 In your hyperbeam project directory deploy the team with:
 
 ```
-npx -y bam permaweb/hyperbeam-cook .
+npx -y degit permaweb/hyperbeam-cook . --force
 ```
 
 This should install the following files:
